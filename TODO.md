@@ -125,3 +125,4 @@ No dedicated topic for this integration. Once the 10 integrations claimed on
 - **Local modes are not a goal**: the first-generation access point websocket
   (`ws://192.168.120.1:81`) needs the container to join the stove's Wi-Fi,
   and Maestro+ Bluetooth is out of reach of a Gladys container.
+- 2026-12-08 — Logo: forbidden; https://www.mcz.it/it/note-legali says the marks and logos on the site may not be used on any other website without the written consent of MCZ Group SpA; holder read there: MCZ Group SpA. No logo, notice added.

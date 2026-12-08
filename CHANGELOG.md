@@ -10,6 +10,10 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+### Changed
+
+- Docs: trademark notice for MCZ (no logo: the MCZ legal notice reserves its logos)
+
 ## [0.1.2] - 2026-12-03
 
 ### Security

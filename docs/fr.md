@@ -145,3 +145,5 @@ l'intégration Home Assistant [maestro_mcz](https://github.com/Robbe-B/maestro_m
 de Robbe-B et ses contributeurs (licence Apache 2.0). Les états historiques
 des poêles Maestro et les codes d'alarme sont documentés par
 [maestrogateway](https://github.com/Chibald/maestrogateway) (Chibald).
+
+MCZ et son logo sont des marques de MCZ Group SpA.

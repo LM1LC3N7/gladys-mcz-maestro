@@ -79,3 +79,5 @@ the multi-arch image to GHCR and publishes the GitHub Release. The
 ## License
 
 Apache-2.0.
+
+MCZ and its logo are trademarks of MCZ Group SpA.

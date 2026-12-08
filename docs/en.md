@@ -131,3 +131,5 @@ Assistant integration [maestro_mcz](https://github.com/Robbe-B/maestro_mcz)
 by Robbe-B and contributors (Apache License 2.0). The historic Maestro states
 and alarm codes are documented by
 [maestrogateway](https://github.com/Chibald/maestrogateway) (Chibald).
+
+MCZ and its logo are trademarks of MCZ Group SpA.
