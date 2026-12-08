@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [0.1.3] - 2026-12-08
+
 ### Changed
 
 - Docs: trademark notice for MCZ (no logo: the MCZ legal notice reserves its logos)
@@ -48,6 +50,7 @@ the notes of the version's GitHub Release.
   the reason when the stove itself is off the MCZ cloud.
 - "Test the connection" button.
 
-[Unreleased]: https://github.com/LM1LC3N7/gladys-mcz-maestro/compare/v0.1.2...HEAD
+[Unreleased]: https://github.com/LM1LC3N7/gladys-mcz-maestro/compare/v0.1.3...HEAD
+[0.1.3]: https://github.com/LM1LC3N7/gladys-mcz-maestro/compare/v0.1.2...v0.1.3
 [0.1.2]: https://github.com/LM1LC3N7/gladys-mcz-maestro/compare/v0.1.1...v0.1.2
 [0.1.1]: https://github.com/LM1LC3N7/gladys-mcz-maestro/releases/tag/v0.1.1
